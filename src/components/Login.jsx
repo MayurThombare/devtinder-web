@@ -8,9 +8,7 @@ const Login = () => {
   const [password, setPassword] = useState("mayurThombare@786");
   const dispatch = useDispatch();
   const navigate = useNavigate();
-  useEffect(()=>{
-    handleLogin
-  },[])
+
 
   const handleLogin = async () => {
     try {

@@ -16,5 +16,7 @@
  - dispatch an action to add user data on clcik of logn in store
  - did conditional rendering of photo of user on successful login
  - naviagted on feed component on succesful login
+ - if token is not present redirect to login 
+ - Logout Feature
 
  
