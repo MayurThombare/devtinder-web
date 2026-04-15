@@ -18,5 +18,17 @@
  - naviagted on feed component on succesful login
  - if token is not present redirect to login 
  - Logout Feature
+ - get the feed and add the fed in the store
+ - build the user card on feed
+ - edit profile feature
+ - show toast message on save of profile
+ - New page - see all my coonection 
+ - New page - see all my connection Requests
+ - Feature - accept/ reject Connection Request
+
+ Remaining:
+ - send/ ignore user card fromm feed
+ - SignUp New User
+ - E2E testing
 
  

@@ -62,7 +62,10 @@ const NavBar = () => {
                 </Link>
               </li>
               <li>
-                <a>Settings</a>
+                <Link to="/connection">Connections</Link>
+              </li>
+              <li>
+                <Link to="/connectionRequest">Request</Link>
               </li>
               <li onClick={handleLogout}>
                 <a>Logout</a>
