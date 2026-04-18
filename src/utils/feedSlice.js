@@ -7,8 +7,9 @@ const feedSlice = createSlice({
         setFeed:(state,action)=>{
             return action.payload
         },
-        removeFeed:()=>{
-            return null
+        removeFeed:(state,action)=>{
+            const newArray = state.filter((feed)=> feed._id !== action.payload)
+            return newArray
         }
     }
 })

@@ -25,9 +25,10 @@
  - New page - see all my coonection 
  - New page - see all my connection Requests
  - Feature - accept/ reject Connection Request
+  - send/ ignore user card from feed
 
  Remaining:
- - send/ ignore user card fromm feed
+
  - SignUp New User
  - E2E testing
 
