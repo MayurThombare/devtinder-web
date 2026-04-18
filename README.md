@@ -26,10 +26,10 @@
  - New page - see all my connection Requests
  - Feature - accept/ reject Connection Request
   - send/ ignore user card from feed
-
- Remaining:
-
- - SignUp New User
+- SignUp New User
  - E2E testing
 
+ Remaining:
+Nothing 
+ 
  
